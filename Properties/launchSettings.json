@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "P02_SalesDatabase": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
